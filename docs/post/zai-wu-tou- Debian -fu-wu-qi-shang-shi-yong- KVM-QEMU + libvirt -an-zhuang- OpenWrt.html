@@ -202,7 +202,9 @@ virsh shutdown openwrt</pre></div>
 <h3><strong>8.3. 删除 OpenWrt</strong></h3>
 <div class="highlight highlight-source-shell"><pre class="notranslate">virsh destroy openwrt 
 virsh undefine openwrt   或  virsh undefine openwrt --remove-all-storage
-rm -f /var/lib/libvirt/images/openwrt.qcow2</pre></div></div>
+rm -f /var/lib/libvirt/images/openwrt.qcow2</pre></div>
+<h3><strong>8.4. 取消OpenWrt自启</strong></h3>
+<div class="highlight highlight-source-shell"><pre class="notranslate">virsh autostart --disable openwrt</pre></div></div>
 <div style="font-size:small;margin-top:8px;float:right;">❤️ 文章随意转载❤️</div>
 
 </div>

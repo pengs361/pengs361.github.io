@@ -179,3 +179,7 @@ virsh destroy openwrt
 virsh undefine openwrt   或  virsh undefine openwrt --remove-all-storage
 rm -f /var/lib/libvirt/images/openwrt.qcow2
 ```
+### **8.4. 取消OpenWrt自启**
+```sh
+virsh autostart --disable openwrt
+```
