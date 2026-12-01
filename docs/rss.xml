@@ -1,5 +1,9 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>大朋博客 生命不息，折腾不止</title><link>http://dpblog.cciz.cc</link><description>大鹏一日同风起，扶摇直上九万里</description><copyright>大朋博客 生命不息，折腾不止</copyright><docs>http://www.rssboard.org/rss-specification</docs><generator>python-feedgen</generator><image><url>https://pengs361.github.io/favicon.png</url><title>avatar</title><link>http://dpblog.cciz.cc</link></image><lastBuildDate>Sat, 28 Nov 2026 00:00:03 +0000</lastBuildDate><managingEditor>大朋博客 生命不息，折腾不止</managingEditor><ttl>60</ttl><webMaster>大朋博客 生命不息，折腾不止</webMaster><item><title>常用ADB命令</title><link>http://dpblog.cciz.cc/post/chang-yong-ADB-ming-ling.html</link><description>#### 测试连接
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>大朋博客 生命不息，折腾不止</title><link>http://dpblog.cciz.cc</link><description>大鹏一日同风起，扶摇直上九万里</description><copyright>大朋博客 生命不息，折腾不止</copyright><docs>http://www.rssboard.org/rss-specification</docs><generator>python-feedgen</generator><image><url>https://pengs361.github.io/favicon.png</url><title>avatar</title><link>http://dpblog.cciz.cc</link></image><lastBuildDate>Tue, 01 Dec 2026 13:13:21 +0000</lastBuildDate><managingEditor>大朋博客 生命不息，折腾不止</managingEditor><ttl>60</ttl><webMaster>大朋博客 生命不息，折腾不止</webMaster><item><title>virsh常用命令集合</title><link>http://dpblog.cciz.cc/post/virsh-chang-yong-ming-ling-ji-he.html</link><description>
+### 1. 虚拟机生命周期、状态与控制台
+
+* **查看虚拟机列表与状态**
+* `virsh list --all`：列出所有虚拟机（`running` 运行中、`shut off` 已关机、`paused` 暂停），加 `--uuid` 可同时显示 UUID。</description><guid isPermaLink="true">http://dpblog.cciz.cc/post/virsh-chang-yong-ming-ling-ji-he.html</guid><pubDate>Tue, 01 Dec 2026 13:12:51 +0000</pubDate></item><item><title>常用ADB命令</title><link>http://dpblog.cciz.cc/post/chang-yong-ADB-ming-ling.html</link><description>#### 测试连接
 `./adb devices`
 #### 查看已安装软件包
 ```
